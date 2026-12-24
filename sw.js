@@ -1,5 +1,5 @@
 // 앱 화면(플레이어)만 저장해 두고, 음악 파일과 라디오는 건드리지 않아요.
-const CACHE = 'my-music-player-v1';
+const CACHE = 'my-music-player-v2';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
